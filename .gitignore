@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env/
+.venv/
+pip-log.txt
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Production
+build/
+dist/
+out/
+.next/
+.nuxt/
+.docusaurus
+
+# Misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+*.pem
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+debug.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.vs/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Python
+*.egg-info/
+*.egg
+*.pyc
+.Python
+develop-eggs/
+downloads/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+.installed.cfg
+
+# Cache
+.cache/
+.eslintcache
+.stylelintcache
+
+# Convex
+.convex/
+
+# Temp files
+*.log
+*.tmp
+*~
+
+# System Files
+.DS_Store
+Thumbs.db
